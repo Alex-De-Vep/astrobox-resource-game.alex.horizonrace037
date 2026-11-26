@@ -1,0 +1,28 @@
+{
+  "item": {
+    "id": "game.alex.horizonrace037",
+    "restype": "quick_app",
+    "name": "Горизонт",
+    "description": "Обгоняй машины, копи заряд нитро и ставь рекорды на четырёх трассах.\n\nOutrun traffic, build up nitro, and set records on four tracks.",
+    "preview": [
+      "preview-1.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "alexdevep",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.3.10",
+      "versionCode": 14,
+      "file_name": "Horizont-0.3.10.rpk"
+    }
+  },
+  "ext": {}
+}
