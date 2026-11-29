@@ -5,7 +5,9 @@
     "name": "Горизонт",
     "description": "Обгоняй машины, копи заряд нитро и ставь рекорды на четырёх трассах.\n\nOutrun traffic, build up nitro, and set records on four tracks.",
     "preview": [
-      "preview-1.png"
+      "preview-1.png",
+      "preview-2.png",
+      "preview-3.png"
     ],
     "icon": "icon.png",
     "cover": "cover.png",
